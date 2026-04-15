@@ -1,0 +1,376 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0ADD0275C99C4DD2141D3743 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F1C9581D7C94F729F50BC3 /* ResultsView.swift */; };
+		28BA9483712B79E694D9623C /* EmotionAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3898ACB8985D2D4FEEFEEFB /* EmotionAnalysis.swift */; };
+		316F101AEA946EF6A7A8DB92 /* CoreMLAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1E8A4C3144DC1FFF3F4D3F /* CoreMLAnalysisService.swift */; };
+		69F5D850299DC5262C1BFD5A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4DB747DE4638891B9B3D0F17 /* Assets.xcassets */; };
+		8A061D70994DF41AB8516F64 /* SentimentMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C0E1964452B516C2897F5CC /* SentimentMeterView.swift */; };
+		A7B7F8E79129A8CE0E0D85B9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C8487BDEDBF406B021A2CB /* ContentView.swift */; };
+		A9D15C115E448319AD9DAB89 /* InputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDAC3BA87270A78710666FAE /* InputView.swift */; };
+		B510ABFC7BC39E51384DEE91 /* EmotiSenseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975148BB6C8D1E9338C742F2 /* EmotiSenseApp.swift */; };
+		B88517995B5AF60BF20AC8AD /* EmotiViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B5E45DEAFC3D868C4884E8B /* EmotiViewModel.swift */; };
+		D3D5040C848B8E759D3AFBF9 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B27F453C47B9E53F9E525B /* HistoryView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B5E45DEAFC3D868C4884E8B /* EmotiViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotiViewModel.swift; sourceTree = "<group>"; };
+		1CE1C971D49154F310B59BB9 /* EmotiSense.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EmotiSense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		286FF26A4F03B9E2EA779370 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4DB747DE4638891B9B3D0F17 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		55B27F453C47B9E53F9E525B /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		6A53CB07077E4A23694FA764 /* EmotiSense.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = EmotiSense.entitlements; sourceTree = "<group>"; };
+		91C8487BDEDBF406B021A2CB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		975148BB6C8D1E9338C742F2 /* EmotiSenseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotiSenseApp.swift; sourceTree = "<group>"; };
+		9C0E1964452B516C2897F5CC /* SentimentMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SentimentMeterView.swift; sourceTree = "<group>"; };
+		BC1E8A4C3144DC1FFF3F4D3F /* CoreMLAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMLAnalysisService.swift; sourceTree = "<group>"; };
+		D3898ACB8985D2D4FEEFEEFB /* EmotionAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionAnalysis.swift; sourceTree = "<group>"; };
+		D6F1C9581D7C94F729F50BC3 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		FDAC3BA87270A78710666FAE /* InputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		214F09754969D5BE538C417E = {
+			isa = PBXGroup;
+			children = (
+				D904646A01FB2260C65DE03B /* EmotiSense */,
+				25DB73E63296B865B5E1BFB0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		25DB73E63296B865B5E1BFB0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CE1C971D49154F310B59BB9 /* EmotiSense.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		30F396B953924EC1F8CE9B99 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D3898ACB8985D2D4FEEFEEFB /* EmotionAnalysis.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		590E5067A3388E752FC4B646 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				0B5E45DEAFC3D868C4884E8B /* EmotiViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AF7E81E4CD099856BBB4107A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				91C8487BDEDBF406B021A2CB /* ContentView.swift */,
+				55B27F453C47B9E53F9E525B /* HistoryView.swift */,
+				FDAC3BA87270A78710666FAE /* InputView.swift */,
+				D6F1C9581D7C94F729F50BC3 /* ResultsView.swift */,
+				9C0E1964452B516C2897F5CC /* SentimentMeterView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D904646A01FB2260C65DE03B /* EmotiSense */ = {
+			isa = PBXGroup;
+			children = (
+				4DB747DE4638891B9B3D0F17 /* Assets.xcassets */,
+				6A53CB07077E4A23694FA764 /* EmotiSense.entitlements */,
+				975148BB6C8D1E9338C742F2 /* EmotiSenseApp.swift */,
+				286FF26A4F03B9E2EA779370 /* Info.plist */,
+				30F396B953924EC1F8CE9B99 /* Models */,
+				DB044DF188C989840A306CFE /* Services */,
+				590E5067A3388E752FC4B646 /* ViewModels */,
+				AF7E81E4CD099856BBB4107A /* Views */,
+			);
+			path = EmotiSense;
+			sourceTree = "<group>";
+		};
+		DB044DF188C989840A306CFE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BC1E8A4C3144DC1FFF3F4D3F /* CoreMLAnalysisService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3ECC0186F31EADA4CDEC306F /* EmotiSense */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8817A8F6122BE7FA0158854E /* Build configuration list for PBXNativeTarget "EmotiSense" */;
+			buildPhases = (
+				CC7137FFC5A6A31333D785B5 /* Sources */,
+				17F63FBABACA1DDEC313D9D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EmotiSense;
+			packageProductDependencies = (
+			);
+			productName = EmotiSense;
+			productReference = 1CE1C971D49154F310B59BB9 /* EmotiSense.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		581D57E8933B52F234A1C703 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3ECC0186F31EADA4CDEC306F = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = D294C0262422346DE63F8697 /* Build configuration list for PBXProject "EmotiSense" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 214F09754969D5BE538C417E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3ECC0186F31EADA4CDEC306F /* EmotiSense */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		17F63FBABACA1DDEC313D9D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69F5D850299DC5262C1BFD5A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC7137FFC5A6A31333D785B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7B7F8E79129A8CE0E0D85B9 /* ContentView.swift in Sources */,
+				316F101AEA946EF6A7A8DB92 /* CoreMLAnalysisService.swift in Sources */,
+				B510ABFC7BC39E51384DEE91 /* EmotiSenseApp.swift in Sources */,
+				B88517995B5AF60BF20AC8AD /* EmotiViewModel.swift in Sources */,
+				28BA9483712B79E694D9623C /* EmotionAnalysis.swift in Sources */,
+				D3D5040C848B8E759D3AFBF9 /* HistoryView.swift in Sources */,
+				A9D15C115E448319AD9DAB89 /* InputView.swift in Sources */,
+				0ADD0275C99C4DD2141D3743 /* ResultsView.swift in Sources */,
+				8A061D70994DF41AB8516F64 /* SentimentMeterView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		58B18726C0B2A6A0E09E7CCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		63A986AEACED6A66C7B7C298 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EmotiSense/EmotiSense.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = EmotiSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.emotisense;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		850CC9C7635A7F5E5B356C65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EmotiSense/EmotiSense.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = EmotiSense/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.emotisense;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C2CF5437F8F2727269053469 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8817A8F6122BE7FA0158854E /* Build configuration list for PBXNativeTarget "EmotiSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				850CC9C7635A7F5E5B356C65 /* Debug */,
+				63A986AEACED6A66C7B7C298 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D294C0262422346DE63F8697 /* Build configuration list for PBXProject "EmotiSense" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58B18726C0B2A6A0E09E7CCE /* Debug */,
+				C2CF5437F8F2727269053469 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 581D57E8933B52F234A1C703 /* Project object */;
+}

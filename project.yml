@@ -1,0 +1,32 @@
+name: EmotiSense
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    iOS: "16.2"
+  xcodeVersion: "15.0"
+
+targets:
+  EmotiSense:
+    type: application
+    platform: iOS
+    sources:
+      - EmotiSense
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.emotisense
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+    info:
+      path: EmotiSense/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        CFBundleDisplayName: EmotiSense
+        ITSAppUsesNonExemptEncryption: false
+    entitlements:
+      path: EmotiSense/EmotiSense.entitlements
